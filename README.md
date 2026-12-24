@@ -1,47 +1,39 @@
-<h1 align="center">Hi,Myself Devansh Patel </h1>
+# Devansh Patel
 
-<p align="center">
-  <strong>Making real life applications </strong> • Open Source Contributor • Learning AI/ML
-</p>
+**Web Developer · Distributed Systems · Open Source**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=720&lines=Building+scalable+Java+backend+applications;Exploring+AI+and+Machine+Learning;Contributing+to+Open+Source" alt="typing" />
-</p>
+I'm a Computer Science student who likes understanding how things work under the hood, especially Java backend architecture, distributed systems, APIs, and the infrastructure behind reliable software. I enjoy building real-world applications, exploring open source, and learning by designing and debugging systems myself.
+
+Currently exploring scalable backend engineering, AI/ML fundamentals, open-source development, and building projects.
 
 ---
 
-##  About me
+### Tech Stack
 
-I am a Computer Science student and a passionate Java backend developer who enjoys building scalable web applications, contributing to open-source projects, and learning new technologies like AI/ML. I also practice algorithms and data structures to level up my problem-solving skills.
+**Languages:** Java · Python · TypeScript · JavaScript **Frontend:** React · Next.js · HTML · CSS  
+**Backend:** Node.js · MySQL · MongoDB  
+**Tools:** Git · GitHub · VS Code  
+**Interests:** Distributed Systems · Microservices · Scalable APIs · Data Structures & Algorithms · AI/ML · Open Source
 
--  **Currently studying:** Computer Science
--  **Focus:** Java backend, distributed systems, APIs
--  **Currently learning:** AI/ML fundamentals
+### Selected Projects
 
----
+- **[DoctorG](https://github.com/Devansh-18155/DoctorG)** — A production-quality MVP for patients in India to discover verified doctors near them, book slots, pay online, and track their live OPD queue in real time so they never waste hours in hospital waiting rooms.
+- **[BidWar](https://github.com/Devansh-18155/ecell)** — A responsive, high-concurrency, real-time web application for managing team-wise company sales cards. The system features a private Admin Panel for editing cards, configuring grid layouts, and executing atomic company-wide percentage adjustments, alongside a strictly read-only public Customer View designed to support thousands of simultaneous viewers without noticeable lag.
+- **[ScheduleEz](https://github.com/Devansh-18155/ScheduleEz)** — ScheduleEz automates this entire process! By entering your required subjects, slot sections, and teacher preferences, ScheduleEz's constraint-satisfaction engine evaluates all possible combinations in milliseconds, prunes slot clashes, and ranks the best possible timetables scored by professor ratings.
+- **[Mental Health Chatbot](https://github.com/Devansh-18155/mental-health-chatbot)** — An NLP-driven mental health chatbot featuring real-time sentiment detection, context-aware memory, and automated crisis-helpline routing.
 
-##  Tech Stack
+### Achievements
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,mongodb,mysql,java,python,git,github,vscode" alt="tech" />
-</p>
+- **Finalist** — INNOVATE Hackathon 2026 (DevHarbour)
+- **Semi-finalist** — ETHIndia / Devfolio Buildathon
+- **Top Contributor** — Hacktoberfest Open Source Sprint
 
----
+### Currently Exploring
 
-##  GitHub Stats
+- Scalable Java backend projects and microservices architecture
+- Distributed systems, API performance, and database optimization
+- AI/ML fundamentals, Data Structures & Algorithms, and open-source contributions
 
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=Devansh-18155&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+### Connect
 
----
-
-## 🔭 What I'm working on
-
--  Improving Java backend projects and microservices
--  Practicing Data Structures & Algorithms
--  Contributing to open-source projects
-
----
-
-<p align="center"><em>Thanks for visiting!
+[LinkedIn](https://www.linkedin.com/in/devansh-patel-418471345/) · [X](https://x.com/Devansh1896) · [Email](mailto:devanshpatel6679@gmail.com)
