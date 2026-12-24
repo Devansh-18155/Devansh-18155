@@ -12,7 +12,7 @@ Currently exploring scalable backend engineering, AI/ML fundamentals, open-sourc
 
 **Languages:** Java · Python · TypeScript · JavaScript **Frontend:** React · Next.js · HTML · CSS  
 **Backend:** Node.js · MySQL · MongoDB  
-**Tools:** Git · GitHub · VS Code  
+**Tools:** Git · GitHub ·
 **Interests:** Distributed Systems · Microservices · Scalable APIs · Data Structures & Algorithms · AI/ML · Open Source
 
 ### Selected Projects
