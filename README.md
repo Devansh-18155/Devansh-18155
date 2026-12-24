@@ -36,4 +36,4 @@ Currently exploring scalable backend engineering, AI/ML fundamentals, open-sourc
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/devansh-patel-418471345/) · [X](https://x.com/Devansh1896) · [Email](devanshpatel6679@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/devansh-patel-418471345/) · [X](https://x.com/Devansh1896) · [Portfolio](https://devansh-portfoliovercelapp.vercel.app/) · [Email](devanshpatel6679@gmail.com)
